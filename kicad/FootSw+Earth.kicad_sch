@@ -2247,18 +2247,6 @@
 		(uuid "9157c5f8-1f95-47d9-91c8-167019b2d702")
 	)
 	(junction
-		(at 157.48 90.17)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a3dc694c-7865-4656-bcfe-fc9047bc7690")
-	)
-	(junction
-		(at 157.48 92.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "aaa561b0-fa6a-418b-869b-92a4398ebbf3")
-	)
-	(junction
 		(at 113.03 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2283,6 +2271,12 @@
 		(uuid "b68bccad-04de-4a18-b299-77918aa92c63")
 	)
 	(junction
+		(at 157.48 92.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bb6ed879-c8ec-46af-8951-d6c6487ab7e4")
+	)
+	(junction
 		(at 118.11 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2293,6 +2287,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ea7cd278-e0c5-47f2-bedb-678ddc4a9bf7")
+	)
+	(junction
+		(at 157.48 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f949c86a-cd5d-49ab-b2cc-6c0f9ec2f48b")
 	)
 	(wire
 		(pts
@@ -2333,16 +2333,6 @@
 			(type default)
 		)
 		(uuid "133fb418-326e-48c2-990d-d9b61d117379")
-	)
-	(wire
-		(pts
-			(xy 154.94 90.17) (xy 157.48 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19debd54-7250-49a3-a2f4-c8a3865beb13")
 	)
 	(wire
 		(pts
@@ -2433,6 +2423,16 @@
 			(type default)
 		)
 		(uuid "4d30bcf7-367d-45c5-87c0-8a04b42e6f04")
+	)
+	(wire
+		(pts
+			(xy 148.59 67.31) (xy 148.59 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4dd87891-d37e-4698-a00c-25df7569155a")
 	)
 	(wire
 		(pts
@@ -2556,6 +2556,16 @@
 	)
 	(wire
 		(pts
+			(xy 157.48 87.63) (xy 170.18 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8903c03a-8ad4-46d6-b9a9-332c74eb905a")
+	)
+	(wire
+		(pts
 			(xy 118.11 67.31) (xy 118.11 83.82)
 		)
 		(stroke
@@ -2596,16 +2606,6 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 87.63) (xy 170.18 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "97986a9e-7522-4c8e-a21b-ceda6cc431bf")
-	)
-	(wire
-		(pts
 			(xy 132.08 67.31) (xy 132.08 76.2)
 		)
 		(stroke
@@ -2636,13 +2636,33 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 67.31) (xy 148.59 69.85)
+			(xy 134.62 71.12) (xy 129.54 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c492ab76-1e6f-4c7b-a50e-fcb33e2a646d")
+		(uuid "b3c75478-75dc-4eab-a543-da466e66ef9f")
+	)
+	(wire
+		(pts
+			(xy 154.94 90.17) (xy 157.48 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0610943-303a-4ffc-85d5-646f061b29fa")
+	)
+	(wire
+		(pts
+			(xy 157.48 90.17) (xy 157.48 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3d91d3a-6e9d-40bf-99cf-3dfc2a87d0e4")
 	)
 	(wire
 		(pts
@@ -2666,7 +2686,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 71.12) (xy 129.54 71.12)
+			(xy 146.05 71.12) (xy 142.24 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2696,16 +2716,6 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 90.17) (xy 157.48 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e1f5d491-3f05-46e8-8930-e580ff26ef78")
-	)
-	(wire
-		(pts
 			(xy 133.35 123.19) (xy 133.35 115.57)
 		)
 		(stroke
@@ -2723,16 +2733,6 @@
 			(type default)
 		)
 		(uuid "e714cfe0-4fba-441c-b8d0-b2fcac125b43")
-	)
-	(wire
-		(pts
-			(xy 148.59 78.74) (xy 148.59 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e81fbb94-8fda-495d-93dc-726e38c8905b")
 	)
 	(wire
 		(pts
@@ -3566,7 +3566,7 @@
 	)
 	(symbol
 		(lib_id "Diode:SB120")
-		(at 148.59 73.66 90)
+		(at 138.43 71.12 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3575,7 +3575,7 @@
 		(dnp no)
 		(uuid "a5a68da0-6a1f-4440-95ea-7ef5f56dcb58")
 		(property "Reference" "D2"
-			(at 151.13 74.6126 90)
+			(at 142.748 70.104 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3584,7 +3584,7 @@
 			)
 		)
 		(property "Value" "SB120"
-			(at 151.13 72.0726 90)
+			(at 146.304 72.644 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3593,7 +3593,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P2.54mm_Vertical_AnodeUp"
-			(at 153.035 73.66 0)
+			(at 138.43 66.675 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3602,7 +3602,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.diodes.com/_files/datasheets/ds23022.pdf"
-			(at 148.59 73.66 0)
+			(at 138.43 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3611,7 +3611,7 @@
 			)
 		)
 		(property "Description" "20V 1A Schottky Barrier Rectifier Diode, DO-41"
-			(at 148.59 73.66 0)
+			(at 138.43 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3626,7 +3626,7 @@
 			(uuid "7cdeed02-828d-4095-bcb6-d122025714b2")
 		)
 		(instances
-			(project ""
+			(project "FootSw+Earth"
 				(path "/a754d18b-6eb8-4f04-9b20-a7c7f25da2bf"
 					(reference "D2")
 					(unit 1)
@@ -3967,7 +3967,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "2093d303-79fb-431d-a86c-3aeaaee394f5")
+			(uuid "2093d303-79fb-431d-a86c-3aeaaee394f6")
 		)
 		(instances
 			(project ""
@@ -4046,17 +4046,15 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 162.56 90.17 0)
-		(mirror y)
+		(at 162.56 92.71 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "fb172ba4-787f-42d6-ac42-b6ef3a085536")
 		(property "Reference" "J5"
-			(at 163.83 90.1699 0)
+			(at 163.83 92.7101 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4065,7 +4063,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 163.83 92.7099 0)
+			(at 163.83 90.1701 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4074,7 +4072,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Molex:Molex_KK-254_AE-6410-02A_1x02_P2.54mm_Vertical"
-			(at 162.56 90.17 0)
+			(at 162.56 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4083,7 +4081,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 162.56 90.17 0)
+			(at 162.56 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4092,7 +4090,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 162.56 90.17 0)
+			(at 162.56 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)

@@ -72,11 +72,11 @@
           ""
         ],
         [
-          "lib_footprint_mismatch|66197817|52750000|4f7a295a-21d5-4006-94ea-3f294c456c37|00000000-0000-0000-0000-000000000000",
+          "lib_footprint_mismatch|66225000|59520000|13be70f4-cd99-4ca8-8cad-6db4bea956a1|00000000-0000-0000-0000-000000000000",
           ""
         ],
         [
-          "lib_footprint_mismatch|66225000|59520000|13be70f4-cd99-4ca8-8cad-6db4bea956a1|00000000-0000-0000-0000-000000000000",
+          "lib_footprint_mismatch|66300000|52400000|4f7a295a-21d5-4006-94ea-3f294c456c37|00000000-0000-0000-0000-000000000000",
           ""
         ],
         [
@@ -152,7 +152,7 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.2,
+        "min_clearance": 0.1,
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
@@ -165,7 +165,7 @@
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.5,
+        "min_track_width": 0.2,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
         "solder_mask_to_copper_clearance": 0.0,
